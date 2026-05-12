@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+env/
+tf_env/
+
+# Dataset files
+data/
+test/
+
+# Model checkpoints
+*.pth
+*.pt
+*.h5
+*.keras
+
+# System files
+.DS_Store
+Thumbs.db
+*:Zone.Identifier
+
+# Logs
+*.log
